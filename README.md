@@ -1,24 +1,4 @@
----
-title: LangGraph Agentic RAG
-emoji: 🤖
-colorFrom: blue
-colorTo: gray
-sdk: gradio
-python_version: 3.12
-sdk_version: 6.5.1
-app_file: main.py
-pinned: false
-license: mit
-short_description: RAG with LangGraph, retrieval, web search & validation
-tags:
-  - langgraph
-  - rag
-  - agentic
----
-
 # LangGraph Agentic RAG: Intelligent Document Retrieval System
-
-Try the application on [Hugging Face Spaces](https://huggingface.co/spaces/mcikalmerdeka/langgraph-agentic-rag)
 
 ![Project Header](https://media.githubusercontent.com/media/mcikalmerdeka/langgraph-agentic-rag/main/assets/AI%20Agent%20with%20Langgraph.jpg)
 

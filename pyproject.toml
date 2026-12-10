@@ -1,28 +1,19 @@
 [project]
 name = "langgraph-agentic-rag"
 version = "0.1.0"
-description = "Agentic RAG application built with LangGraph"
+description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.14.3"
 dependencies = [
-    # Core LangChain
-    "langchain==1.2.8",
-    "langchain-core==1.2.8",
-    "langchain-openai==1.1.7",
-    "langchain-community==0.4.1",
-    "langchain-text-splitters==1.1.0",
-    "langchain-chroma==1.1.0",
-    "langchain-tavily==0.2.17",
-    "langgraph==1.0.7",
-    "python-dotenv==1.2.1",
-    "tiktoken==0.12.0",
-    "pytest==9.0.2",
-    "gradio>=6.5.1",
-    "beautifulsoup4>=4.14.3",
+    "langchain>=1.2.8",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.8",
+    "langchain-openai>=1.1.7",
+    "langchain-tavily>=0.2.17",
+    "langchain-text-splitters>=1.1.0",
+    "langgraph>=1.0.7",
+    "pytest>=9.0.2",
+    "python-dotenv>=1.2.1",
+    "tiktoken>=0.12.0",
 ]
-
-[tool.pytest.ini_options]
-testpaths = ["tests"]
-python_files = ["test_*.py"]
-python_functions = ["test_*"]
-addopts = "-v"

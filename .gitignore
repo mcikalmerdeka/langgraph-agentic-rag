@@ -17,12 +17,13 @@ wheels/
 # # Python packages files
 # *__init__.py
 
-# IDE/Editor files
-.vscode/
-.opencode/
-
 # Vector store
 # vector_store/
 
 # Application logs
 logs/
+
+# AXIOM
+.agents/
+.env.AXIOM
+opencode.json
