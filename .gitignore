@@ -6,6 +6,7 @@ dist/
 wheels/
 *.egg-info
 .pytest_cache/
+.ruff_cache/
 .benchmarks/
 
 # Virtual environments
@@ -13,17 +14,19 @@ wheels/
 
 # Environment variables
 .env
+.env.*
+!.env.example
 
-# # Python packages files
-# *__init__.py
+# Vector store and generated data
+vector_store/
+data/rerank_cache/
 
-# Vector store
-# vector_store/
+# Streamlit secrets
+.streamlit/secrets.toml
 
 # Application logs
 logs/
 
 # AXIOM
 .agents/
-.env.AXIOM
 opencode.json
