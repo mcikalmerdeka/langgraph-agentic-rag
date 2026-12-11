@@ -1,19 +1,39 @@
 [project]
 name = "langgraph-agentic-rag"
-version = "0.1.0"
-description = "Add your description here"
+version = "2.0.0"
+description = "Agentic RAG Workbench: self-correcting retrieval with LangGraph and Streamlit"
 readme = "README.md"
-requires-python = ">=3.14.3"
+requires-python = ">=3.14"
 dependencies = [
-    "langchain>=1.2.8",
-    "langchain-chroma>=1.1.0",
-    "langchain-community>=0.4.1",
+    "streamlit>=1.68.0",
     "langchain-core>=1.2.8",
     "langchain-openai>=1.1.7",
+    "langchain-chroma>=1.1.0",
     "langchain-tavily>=0.2.17",
-    "langchain-text-splitters>=1.1.0",
     "langgraph>=1.0.7",
-    "pytest>=9.0.2",
+    "langchain-text-splitters>=1.1.0",
     "python-dotenv>=1.2.1",
     "tiktoken>=0.12.0",
+    "rank-bm25>=0.2.2",
+    "flashrank>=0.2.10",
+    "chromadb>=1.5.9",
+    "numpy>=2.4.2",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+extend-exclude = [".agents", "reference_revamp_3"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

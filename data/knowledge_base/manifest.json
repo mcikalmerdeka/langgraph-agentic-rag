@@ -1,0 +1,60 @@
+{
+  "documents": [
+    {
+      "id": "handbook",
+      "file": "00_company_handbook.md",
+      "title": "Orrery Labs employee handbook",
+      "category": "People & policy",
+      "summary": "Mission, organization, remote work, recharge leave, travel, expenses, and purchasing thresholds."
+    },
+    {
+      "id": "atlas",
+      "file": "01_atlas_platform.md",
+      "title": "Atlas platform guide",
+      "category": "Product",
+      "summary": "Atlas knowledge graph concepts, connectors, pricing tiers, API limits, SLAs, and compliance."
+    },
+    {
+      "id": "beacon",
+      "file": "02_beacon_operations.md",
+      "title": "Beacon operations and incident runbook",
+      "category": "Operations",
+      "summary": "Beacon deployment modes, on-call rotation, severity definitions, Sev-1 runbook, and escalation."
+    },
+    {
+      "id": "cinder",
+      "file": "03_cinder_architecture.md",
+      "title": "Cinder architecture and ownership",
+      "category": "Engineering",
+      "summary": "Cinder pipeline architecture, Platform Data ownership, on-call, SLOs, ADR-014, and backfills."
+    },
+    {
+      "id": "security",
+      "file": "04_security_and_privacy.md",
+      "title": "Security and privacy policy",
+      "category": "Security",
+      "summary": "Data classification, production access, vendor review, incident response, retention, and compliance."
+    },
+    {
+      "id": "onboarding",
+      "file": "05_onboarding_guide.md",
+      "title": "Onboarding guide",
+      "category": "People & policy",
+      "summary": "First 30 days, production access requirements, tools, contacts, and glossary."
+    },
+    {
+      "id": "atlas42",
+      "file": "06_atlas_4_2_release_notes.md",
+      "title": "Atlas 4.2 release notes",
+      "category": "Product",
+      "summary": "Atlas 4.2 features, deprecations, pricing changes, upgrade notes, and known issues."
+    },
+    {
+      "id": "kestrel",
+      "file": "07_kestrel_postmortem.md",
+      "title": "Kestrel outage postmortem",
+      "category": "Operations",
+      "summary": "September 2026 Atlas gateway outage: timeline, root cause, remediation, and lessons."
+    }
+  ]
+}
